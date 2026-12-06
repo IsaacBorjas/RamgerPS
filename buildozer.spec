@@ -12,6 +12,7 @@ fullscreen = 0
 android.permissions = ACCESS_FINE_LOCATION,ACCESS_COARSE_LOCATION,INTERNET,ACCESS_WIFI_STATE,CHANGE_WIFI_MULTICAST_STATE
 android.api = 33
 android.minapi = 24
+android.skip_update = True
 android.archs = arm64-v8a, armeabi-v7a
 android.accept_sdk_license = True
 
