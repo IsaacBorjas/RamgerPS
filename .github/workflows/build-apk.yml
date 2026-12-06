@@ -47,6 +47,8 @@ jobs:
       - name: Preparar SDK para Buildozer
         run: |
           mkdir -p "$ANDROID_SDK_ROOT/tools/bin"
+          ln -sfn "$ANDROID_SDK_ROOT/cmdline-tools/16.0" \
+            "$ANDROID_SDK_ROOT/cmdline-tools/latest"
           ln -sf "$ANDROID_SDK_ROOT/cmdline-tools/16.0/bin/sdkmanager" \
             "$ANDROID_SDK_ROOT/tools/bin/sdkmanager"
           sed -i "/^android.minapi =/a android.sdk_path = $ANDROID_SDK_ROOT" buildozer.spec
